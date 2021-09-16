@@ -1,5 +1,24 @@
 ## Bot-modeling Guide
 
+### Backend Integration
+
+#### Trigger
+
+For the bot to be triggered, the service must send an appropriate [monitoring message](https://github.com/rwth-acis/mobsos-data-processing/wiki/Manual#2-monitor-a-service).
+
+```json
+{
+    "serviceAlias": "",
+    "functionName": "",
+    "attributes":{}
+}
+```
+
+The `serviceAlias` attribute should contain the alias given by the @ServicePath annotation. 
+The `functionName`attribute should contain the name of the function. 
+Any type of attribute (@PathParam/@QueryParam/@BodyParam) should be listed in the `attributes` attribute.
+If the service uses [PoJo's](https://en.wikipedia.org/wiki/Plain_old_Java_object) the developer can make use of the [Gson library](https://github.com/google/gson).
+
 ### A Bot's Basic Configuration
 
 First, to be able to deploy the bot (on a running instance of the [SBFManager](https://github.com/rwth-acis/las2peer-Social-Bot-Manager-Service), we will need to connect an Instance element to a Bot element with the "has" relation.   
