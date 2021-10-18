@@ -29,6 +29,7 @@ At the beginning of a conversation, the bot will wait for the user's message. Af
  For an easy example, lets say we modelled the bot to expect a greeting from the user and great them back. For that cause, the "greeting" Intent was defined in the NLU Model. Additionally, the Intent attribute of the Incoming Message element will contain "greeting" and the Chat Response's "Message" attribute will contain the message "Hello :)". If the user now greets the bot, the bot will extract the "greeting" Intent and jump to the fitting Incoming Message element and then greet the user back with "Hello :)".
 
 Note that one Incoming Message element can also be triggered by different Intents. Simply separate the Intents using a comma:
+
 ![MessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/csvIntents.png)  
 
 An additional option is to let the bot use multiple Chat Response elements for one Incoming Message element. This would simply lead to the bot randomly choosing one of the available Chat Responses to give to the user, making the bot a bit more interactive.  
