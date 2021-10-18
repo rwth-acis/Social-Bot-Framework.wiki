@@ -32,6 +32,7 @@ Note that one Incoming Message element can also be triggered by different Intent
 ![MessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/csvIntents.png)  
 
 An additional option is to let the bot use multiple Chat Response elements for one Incoming Message element. This would simply lead to the bot randomly choosing one of the available Chat Responses to give to the user, making the bot a bit more interactive.  
+
 ![MultipleMessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/MultipleMessageModelling.png)  
 
 ### Default Bot Message
@@ -47,6 +48,8 @@ After a first chat interaction with the bot, there also is the possibility to cr
 
 The Intent attribute of the follow-up Incoming Message elements can remain empty as the leadsTo relation will take care of forwarding the state. For these messages to be reachable from the initial state, the Messenger will again need to connect to these elements using the "generates" relation and the elements will also need to have the Intent attribute set. Once there is no follow-up message the conversation path will be quit and the conversation will go back to the initial state. If no fitting Intent is recognized, the bot will simply send the default message. If one of the leadsTo relations is empty, this path will be taken if no fitting Intent was found while in a conversation.
 Continuing the previous greeting example, the user could have changed the bot's initial message to "Hello :), how was your day?". To model a fitting response, the user added the Intents "positive" & "negative", added new Incoming Message elements with the leadsTo relation and added Chat Responses with fitting answers. The bot would now, after asking the user about their day, expect a positive or negative answer and respond accordingly.
+
+It is also possible to trigger one leadsTo using different Intents by separating the Intents using a comma. 
 
 ### Use recognized Entities in Chat Responses
 
