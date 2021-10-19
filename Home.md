@@ -85,6 +85,15 @@ To model this you need to do the following:
 
 ![communicationstate](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/communicationState.png)
 
+Apart from the defined action parameters, the JSON body contained in the request to the service will contain following additional attributes: 
+
+```json
+{
+    "channelID": "",
+    "closeContext": ""
+}
+```
+
 The service will need to respond to the request with a json file containing the following data: 
 
 ```json
