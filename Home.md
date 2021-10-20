@@ -89,8 +89,14 @@ Apart from the defined action parameters, the JSON body contained in the request
 
 ```json
 {
-    "channelID": "",
-    "closeContext": ""
+    "msg": "Message the bot received from the user",
+    "botName":"AgentId of Bot",
+    "channel": "Channel Id of bot and user conversation",
+    "intent":"Recognized Intent",
+    "entities":"List of recongized entities",
+    "email":"Email address of user",
+    "user":"Username of user",
+    "time":"timestamp"
 }
 ```
 
