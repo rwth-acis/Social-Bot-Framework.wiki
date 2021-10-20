@@ -85,6 +85,18 @@ To model this you need to do the following:
 
 ![communicationstate](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/communicationState.png)
 
+The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service: 
+
+* Action Type: Service
+* Function Name: Name of function in implementation. 
+* Service Alias: Short name of las2peer service. Usually defined at beginning of service code. 
+
+In case the service is not a las2peer service, but still supports swagger, the parameters need to be set in the following way: 
+
+* Action Type: OpenAPI
+* Function Name: Name of function in implementation, can be found by looking up the swagger.json file and searching the operationID of the function. 
+* Service Alias: Base URL of the SERVICE, such that <URL>/swagger.json results in the swagger.json file. 
+
 Apart from the defined action parameters, the JSON body contained in the request to the service will contain following additional attributes: 
 
 ```json
