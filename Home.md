@@ -16,7 +16,12 @@ When creating a Chatbot, some additional elements are needed. These will be the 
 ![ChatbotBasicConfiguration](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/ChatbotBasicConfiguration.png)
 
 
-The NLU Knowledge element represents the bot's used NLU Model(language model), thus the bot's vocabulary. As attributes, the NLU Knowledge element will need an arbitrary name, the address of the Rasa server hosting the NLU Model, and an ID to differentiate between multiple NLU Models, as a bot can possess multiple NLU Models. The Messenger element will represent the used communication platform, for which the platforms Slack and Rocket.Chat are currently available. After setting a platform as an attribute, an additional authentication token will be needed which should be provided by the platforms themselves.
+The NLU Knowledge element represents the bot's used NLU Model(language model), thus the bot's vocabulary. As attributes, the NLU Knowledge element will need an arbitrary name, the address of the Rasa server hosting the NLU Model, and an ID to differentiate between multiple NLU Models, as a bot can possess multiple NLU Models. The Messenger element will represent the used communication platform, for which the platforms Slack and Rocket.Chat are currently available. After setting a platform as an attribute, an additional authentication token will be needed which should be provided by the platforms themselves:
+
+* Slack: Create Bot Slack App in the App navigator. Creator of bot will have access to the bot's token. 
+* Rocket.Chat: Administrator will need to create a bot user and provide name and password for bot user. The auth token will then be name:password.
+* Moodle Forum/Chat: Administrator of moodle instance will need to create user and provide the authentication token. 
+* Telegram: Use bot father (https://t.me/botfather) to create bot user. The bot father also provides the authentication token.
 
 ## Modelling Chatbot-User Interaction
 
@@ -85,7 +90,7 @@ To model this you need to do the following:
 
 ![communicationstate](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/communicationState.png)
 
-The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service: 
+The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service (note that the services need to be bootstrapped with each other): 
 
 * Action Type: Service
 * Function Name: Name of function in implementation. 
