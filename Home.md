@@ -210,7 +210,7 @@ To prevent unauthorized users to delete bots, an additional array needs to be pr
 ```json
 { "messengerNames":[
   {
-    "name": "Given Name of Messenger Element found in "Name" attribute of Messenger Element", 
+    "name": "Given Name of Messenger Element found in <Name> attribute of Messenger Element", 
     "authToken": "Authentication Token String"
   },...]
 }
