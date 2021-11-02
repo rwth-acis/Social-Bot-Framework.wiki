@@ -72,6 +72,23 @@ This results in following behaviour:
 
 ![entityName](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityName.png)
 
+### Use recognized Entities to choose Chat Response
+
+It is also possible to use recognized entity values to trigger specific Chat Responses. To do this, you simply need to write the expected entity value in the "trigger" arrow which connects the Incoming Message element with the Chat Response element. If no fitting entity value is found, the Chat Response with an empty trigger arrow will be chosen. 
+
+Here a quick example: 
+First we have our NLU model: 
+
+![numberEntity](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/numberEntity.png)
+
+Then the trigger arrow: 
+
+![entityChatResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityChatResponse.png)
+
+And this is the conversation with the bot: 
+
+![entityChatResponseExample](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityChatResponseExample.png)
+
 ### File Messages
 
 In addition to modeling simple textual responses, it is also possible to let the bot send a file to the user as a response. For that purpose, the Chat Response Element contains two additional attributes called "FileURL" and "ErrorMessage". FileURL should simply contain the URL to the file's download page. ErrorMessage should simply contain a message, which will be sent to the user in case an error occurs when retrieving the file.
