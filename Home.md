@@ -194,9 +194,8 @@ When using the interactive messages in Slack, it is necessary to:
 
 2. Activate interactive components in the Slack app settings (on the left side: Basic Information: Add features and functionality, Interactive Components. After activating this feature, a Request URL is needed. A Request URL is an address where notification about button clicks will be sent.)
 
-3. Configuring the Request URL. The ip address and port where Slack posts the request (the address from the SBFManager), Slack app token, the bot name from the frontend, the instance name from the frontend and the buttonIntent name are needed. Using a buttonIntent can be useful when wanting to trigger specific functions with button clicks.
+3. Configuring the Request URL. The ip address and port where Slack posts the request (the address from the SBFManager), Slack app token, the bot name from the frontend, the instance name from the frontend and the buttonIntent name are needed. Using a buttonIntent can be useful when wanting to trigger specific functions with button clicks. Another possibility is to not add the predefined buttonIntent, the message is then sent to the Rasa Server as usual.
    http://{ipAddress:port}/SBFManager/bots/{botName}/appRequestURL/{instanceName}/{buttonIntent}/{token}.
-   Another possibility is to not add the predefined buttonIntent, the message is then sent to the Rasa Server as usual.
    http://{ipAddress:port}/SBFManager/bots/{botName}/appRequestURL/{instanceAlias}/{token}.
 
 4. Configuring a route that can be publicly accessed when hosting the SBFManager on a local system. This entails a TCP port sharing:
