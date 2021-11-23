@@ -196,8 +196,8 @@ When using the interactive messages in Slack, it is necessary to:
 
 3. Configuring the Request URL. The ip address and port where Slack posts the request (the address from the SBFManager), Slack app token, the bot name from the frontend, the instance name from the frontend and the buttonIntent name are needed. Using a buttonIntent can be useful when wanting to trigger specific functions with button clicks.
    http://{ipAddress:port}/SBFManager/bots/{botName}/appRequestURL/{instanceName}/{buttonIntent}/{token}.
-Another possibility is to not add the predefined buttonIntent, the message is then sent to the Rasa Server as usual.
-   http://{ipAddress:port}/SBFManager/bots/{botName}/appRequestURL/{instanceAlias}/{token}
+   Another possibility is to not add the predefined buttonIntent, the message is then sent to the Rasa Server as usual.
+   http://{ipAddress:port}/SBFManager/bots/{botName}/appRequestURL/{instanceAlias}/{token}.
 
 4. Configuring a route that can be publicly accessed when hosting the SBFManager on a local system. This entails a TCP port sharing:
 - either by logging into your fritzbox, then go to the internet settings and then port sharing. When using the URL for the Request URL, the newly created public URL needs to be provided
