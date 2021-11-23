@@ -158,14 +158,6 @@ The service can also respond to the request with a json file containing the foll
 The `blocks` attribute represents the service's response to the user in form of an interactive message.
 The Slack block kit builder, to create an interactive message in Slack, can be found at https://app.slack.com/block-kit-builder
 
-Currently supported types of message components in Slack:
-
-- plain text (when using the blocks to encode text, it is formated)
-- action checkboxes, including their description
-- action buttons
-- action radio buttons
-- divider
-
 ### Sending Files to a Service
 
 When modeling the conversation between bot and user, there is also the possibility to let the bot expect files from a user. To be precise, a user could trigger a service by sending a file, which would get forwarded to the service for further processing. Let us take our communication state from before and presume that the Bot Action Element is a service that expects a file:
