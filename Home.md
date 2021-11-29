@@ -44,7 +44,7 @@ An additional option is to let the bot use multiple Chat Response elements for o
 ### Default Bot Message
 Adding an Incoming Message with the Intent attribute set to "default" would lead to the bot giving out a default answer if it does not understand a message (i.e. having low confidence when extracting the Intent) and stop the current conversation path.
 
-It is also possible to give out default messages that do not break the current conversation path. For that, an additional Incoming Message element is needed with the Intent name "defaultX". X represents a positive number, which indicates how often a bot should give out the "defaultX" message. After "X" tries, the bot will cut off the conversation path and give out the normal "default" message, if provided.   
+It is also possible to give out default messages that do not break the current conversation path. For that, an additional Incoming Message element is needed with the Intent name "defaultXY". Y represents a positive number, which indicates how often a bot should give out the "defaultX" message. After "Y" tries, the bot will cut off the conversation path and give out the normal "default" message, if provided.   
 
 ### Modelling Chatbot-User Interaction: Creating a Conversation Path
 
