@@ -21,8 +21,10 @@ If the service uses [PoJo's](https://en.wikipedia.org/wiki/Plain_old_Java_object
 
 ### A Bot's Basic Configuration
 
-First, to be able to deploy the bot (on a running instance of the [SBFManager](https://github.com/rwth-acis/las2peer-Social-Bot-Manager-Service), we will need to connect an Instance element to a Bot element with the "has" relation.   
+First, to be able to deploy the bot (on a running instance of the [SBFManager](https://github.com/rwth-acis/las2peer-Social-Bot-Manager-Service), we will need to connect an Instance element to a Bot element with the "has" relation. 
+  
 ![BotBasicConfiguration](assets/BotBasicConfiguration.png)  
+
 The Instance element will represent the las2peer instance on which our used services are running and on which our bot will be acting. For the attributes, an arbitrary name can be given and the address of the las2peer instance is also needed. There is also the optional attribute "Environment Separator", which can be used if multiple subcategories are defined in the instance. The Bot element will only need a name, with which the las2peer network will identify the created bot.
 When creating a Chatbot, some additional elements are needed. These will be the NLU Knowledge element and the Messenger element. The Bot element will use the "has" relation connecting both of these elements.
 ![ChatbotBasicConfiguration](assets/ChatbotBasicConfiguration.png)
