@@ -119,6 +119,7 @@ To model this you need to do the following:
 * The bot action will now be the service with which the user will communicate
 
 ![communicationstate](assets/communicationState.png)
+
 The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service (note that the services need to be bootstrapped with each other): 
 
 * Action Type: Service
@@ -153,8 +154,10 @@ The service will need to respond to the request with a json file containing the 
     "text": "",
     "closeContext": ""
 }
-``
+```
+
 The service can also respond to the request with a json file containing the following data:
+
 ```json
 {
     "blocks": "",
