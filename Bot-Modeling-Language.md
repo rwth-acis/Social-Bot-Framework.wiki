@@ -155,6 +155,9 @@ The service will need to respond to the request with a json file containing the 
     "closeContext": ""
 }
 ```
+The `text` attribute represents the service's response to the user.
+
+The `closeContext` attribute is a boolean value that informs the Social Bot Manager if the communication state is to be maintained or stopped. (Note that, if no closeContext attribute is found, the communication state will automatically be stopped.)
 
 The service can also respond to the request with a json file containing the following data:
 
