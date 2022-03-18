@@ -119,6 +119,32 @@ To model this you need to do the following:
 * The bot action will now be the service with which the user will communicate
 
 ![communicationstate](assets/communicationState.png)
+The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service (note that the services need to be bootstrapped with each other): 
+
+* Action Type: Service
+* Function Name: Name of function in implementation. 
+* Service Alias: Short name of las2peer service. Usually defined at beginning of service code. 
+
+In case the service is not a las2peer service, but still supports swagger, the parameters need to be set in the following way: 
+
+* Action Type: OpenAPI
+* Function Name: Name of function in implementation, can be found by looking up the swagger.json file and searching the operationID of the function. 
+* Service Alias: Base URL of the SERVICE, such that <URL>/swagger.json results in the swagger.json file. 
+
+Apart from the defined action parameters, the JSON body contained in the request to the service will contain following additional attributes: 
+
+```json
+{
+    "msg": "Message the bot received from the user",
+    "botName":"AgentId of Bot",
+    "channel": "Channel Id of bot and user conversation",
+    "intent":"Recognized Intent",
+    "entities":"List of recongized entities",
+    "email":"Email address of user",
+    "user":"Username of user",
+    "time":"timestamp"
+}
+```
 
 The service will need to respond to the request with a json file containing the following data: 
 
@@ -127,12 +153,7 @@ The service will need to respond to the request with a json file containing the 
     "text": "",
     "closeContext": ""
 }
-```
-
-The `text` attribute represents the service's response to the user.
-
-The `closeContext` attribute is a boolean value that informs the Social Bot Manager if the communication state is to be maintained or stopped. (Note that, if no closeContext attribute is found, the communication state will automatically be stopped.)
-
+``
 The service can also respond to the request with a json file containing the following data:
 ```json
 {
