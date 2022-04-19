@@ -227,3 +227,15 @@ When using the interactive messages in Slack, it is necessary to:
 - either by logging into your fritzbox, then go to the internet settings and then port sharing. When using the URL for the Request URL, the newly created public URL needs to be provided
 - by using the app called ngork
 
+### Creating Routines
+
+Routines can be executed at different intervals. The different intervals are:
+
+1. For the intervals "Month", "Day", "Hour" and "Minute" a numerical value must be entered for the attribute "Time". This value specifies after how many months/days/hours/minutes the intervals should always be repeated. For example, if a message is to be sent to a channel once a week, select the interval "Day" and the time "7". Thus the routine is repeated every 7 days.
+
+2. For the intervals "Every Day", "Working Days" and "Weekend" a time in the format hh:mm must be entered for the attribute "Time". This value specifies the time at which the routine should take place on the selected days. For example, if a message is to be sent to a channel every day at 11 a.m. from Monday to Friday, select the interval "Working days" and the time 11:00.
+
+A routine can trigger a bot action.
+
+
+
