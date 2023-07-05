@@ -91,6 +91,8 @@ This results in following behaviour:
 
 ![entityName](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityName.png)
 
+Note that always the last entry will be used, thus, if a new entity with an already recognized entity name is recognized, the old value gets overwritten. 
+
 ### Use recognized Entities to choose Chat Response
 
 It is also possible to use recognized entity values to trigger specific Chat Responses. To do this, you simply need to write the expected entity value in the "trigger" arrow which connects the Incoming Message element with the Chat Response element. If no fitting entity value is found, the Chat Response with an empty trigger arrow will be chosen. 
