@@ -59,6 +59,9 @@ Adding an Incoming Message with the Intent attribute set to "default" would lead
 
 It is also possible to give out default messages that do not break the current conversation path. For that, an additional Incoming Message element is needed with the Intent name "defaultXY". Y represents a positive number, which indicates how often a bot should give out the "defaultX" message. After "Y" tries, the bot will cut off the conversation path and give out the normal "default" message, if provided.   
 
+### Commands
+The framework allows for commands to be executed during the chat conversation. Any Incoming Message element that has a "generates" relation from Messenger to Incoming Message can be executed as a command. The command itself is the intent keyword. Thus, if an intent called "function" is defined in any of the Incoming Message elements, then that message will be triggered. If any Bot Action is linked to the Incoming Message element, then the Action will be triggered. Commands can be triggered anytime in a conversation path.
+
 ### !exit Command & Exit Conversation Message
 
 At any time, writing "!exit" to the bot will lead to it restarting the conversation from the beginning. An Intent called "exit" can also be added and would result in the same effect.   
