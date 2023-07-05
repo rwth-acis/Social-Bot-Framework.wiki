@@ -83,11 +83,11 @@ It is also possible to trigger one leadsTo using different Intents by separating
 The bot is also able to use recognized entities in a chat response. To do so, the text in the response field should simply contain the name of the entitiy in brackets. 
 Let's say the language model looks like this: 
 
-![nluEntityExample](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/nluEntityNameExample.png)
+![nluEntityExample](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/414b5a24-2c41-464b-b916-7cfd313fd90f)
 
 Then during a conversation path you can reference a recognized entity in the following way: 
 
-![entityNameResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityNameResponse.png)
+![entityNameResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assests/wiki-images/entityNameResponse.png)
 
 This results in following behaviour:
 
