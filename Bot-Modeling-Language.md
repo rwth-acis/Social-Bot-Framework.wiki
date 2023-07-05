@@ -122,6 +122,7 @@ To model this you need to do the following:
 * Have an Incoming Message be connected to a Bot Action object with the "uses" relation
 * The bot action will now be the service with which the user will communicate
 * Note that a message can be defined in the Incoming Message element and will be sent to the user before the service call
+
 ![communicationstate](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/d7197c5e-1bc2-4294-98b4-f5ab263116d6)
 
 The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service (note that the services need to be bootstrapped with each other): 
