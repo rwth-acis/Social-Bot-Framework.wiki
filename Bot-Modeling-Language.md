@@ -124,7 +124,7 @@ To model this you need to do the following:
 * The chat response object will be connected to a bot action object with the "uses" relation
 * The bot action will now be the service with which the user will communicate
 
-![communicationstate](assets/communicationState.png)
+![communicationstate](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/d7197c5e-1bc2-4294-98b4-f5ab263116d6)
 
 The parameters of the Bot Action element will need to be set in the following way for when communicating with a las2peer service (note that the services need to be bootstrapped with each other): 
 
