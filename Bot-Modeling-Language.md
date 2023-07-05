@@ -41,15 +41,18 @@ The Incoming Message and Chat Response elements are used for modeling the conver
 ![MessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/1bc91f57-fdfb-47aa-97dc-832fc5483a8d)
 
 At the beginning of a conversation, the bot will wait for the user's message. After the bot receives a message on the chat platform, it will attempt to extract an Intent from the received message. The Incoming Message element will represent the user's messages and the bot's responses. It has an Intent Keyword attribute, which will contain the expected Intent. If the bot recognizes this Intent, the bot will go to this Incoming Message element and trigger the corresponding response defined in the Message field. If the response should be a text message, the "Type" attribute should be "Text Message".   
- For an easy example, lets say we modelled the bot to expect a greeting from the user and great them back. For that cause, the "greeting" Intent was defined in the NLU Model. Additionally, the Intent attribute of the Incoming Message element will contain "greeting" and the Chat Response's "Message" attribute will contain the message "Hello :)". If the user now greets the bot, the bot will extract the "greeting" Intent and jump to the fitting Incoming Message element and then greet the user back with "Hello :)".
+ For an easy example, lets say we modelled the bot to expect a greeting from the user and great them back. For that cause, the "greeting" Intent was defined in the NLU Model. Additionally, the Intent attribute of the Incoming Message element will contain "greeting" and the "Message" attribute will contain the message "Hello :)". If the user now greets the bot, the bot will extract the "greeting" Intent and jump to the fitting Incoming Message element and then greet the user back with "Hello :)".
+
+![Incoming Message Attribute Configuration](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/125094d7-9be3-48ec-9d57-763f1823fbe6)
+
 
 Note that one Incoming Message element can also be triggered by different Intents. Simply separate the Intents using a comma:
 
-![MessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/csvIntents.png)  
+![MessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/85aa8782-5c06-4f77-a255-f85887c11a95)
 
-An additional option is to let the bot use multiple Chat Response elements for one Incoming Message element. This would simply lead to the bot randomly choosing one of the available Chat Responses to give to the user, making the bot a bit more interactive.  
+An additional option is to define multiple messages in the Incoming Message element. This would simply lead to the bot randomly choosing one of the available Chat Responses to give to the user, making the bot a bit more interactive.  
 
-![MultipleMessageModelling](assets/MultipleMessageModelling.png)  
+![MultipleMessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/ebaab7e4-6efd-4cc5-ac21-48911146f537)
 
 Adding an Incoming Message with the Intent attribute set to "default" would lead to the bot giving out a default answer if it does not understand a message (i.e. having low confidence when extracting the Intent).
 
