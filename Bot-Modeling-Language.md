@@ -85,11 +85,11 @@ Let's say the language model looks like this:
 
 Then during a conversation path you can reference a recognized entity in the following way: 
 
-![entityNameResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityNameResponse.png)
+![entityNameResponse](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/a09769f1-a6a9-4903-875d-64a0bdb9f844)
 
 This results in following behaviour:
 
-![entityName](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityName.png)
+![entityName](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityName.png)
 
 ### Use recognized Entities to choose Chat Response
 
