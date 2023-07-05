@@ -87,7 +87,7 @@ Let's say the language model looks like this:
 
 Then during a conversation path you can reference a recognized entity in the following way: 
 
-![entityNameResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assests/wiki-images/entityNameResponse.png)
+![entityNameResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityNameResponse.png)
 
 This results in following behaviour:
 
