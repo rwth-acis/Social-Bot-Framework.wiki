@@ -218,7 +218,7 @@ Similarly, setting the Action Parameter Type to "path" lets our bots know to rep
 
 When modeling the conversation between bot and user, there is also the possibility to let the bot expect files from a user. To be precise, a user could trigger a service by sending a file, which would get forwarded to the service for further processing. Let us take our communication state from before and presume that the Bot Action Element is a service that expects a file:
 
-![communicationstate](assets/communicationState.png)
+![BotAction](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/66d40f4a-703a-40b6-886b-44bb3fc73627)
 
 In this case, we would like the service to be triggered only if a file was sent. To do this, we have the "IsFile" bool attribute in the Incoming Message Element. If the IsFile attribute is checked and no Intent is given, then the Bot Action will be triggered regardless of the file's name (given that a file was sent). If an Intent is given, then Intent extraction will be done on the file's name and see if the extracted Intent corresponds to the Intent given as an attribute in the Incoming Message Element. This for example allows the bot to understand specific file name formats, such as the following:
 
