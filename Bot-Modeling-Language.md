@@ -222,7 +222,7 @@ When modeling the conversation between bot and user, there is also the possibili
 
 In this case, we would like the service to be triggered only if a file was sent. To do this, we have the "IsFile" bool attribute in the Incoming Message Element. If the IsFile attribute is checked and no Intent is given, then the Bot Action will be triggered regardless of the file's name (given that a file was sent). If an Intent is given, then Intent extraction will be done on the file's name and see if the extracted Intent corresponds to the Intent given as an attribute in the Incoming Message Element. This for example allows the bot to understand specific file name formats, such as the following:
 
-![communicationstate](assets/AssignmentIntentExamples.png)
+![AssessmentIntent](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/74781336-255c-45ba-b14e-4f00778413b9)
 
 If a file is sent to a triggered service, it will first be encoded into base64 encoding. Afterwards, the JSON body sent to the triggered service will contain the following attributes:
 
