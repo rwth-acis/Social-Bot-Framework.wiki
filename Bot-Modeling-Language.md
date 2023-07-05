@@ -103,11 +103,12 @@ It is also possible to use recognized entity values to trigger specific Chat Res
 Here a quick example: 
 First we have our NLU model: 
 
-![numberEntity](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/numberEntity.png)
+![entityNLUNum](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/b183b301-1201-414f-a79b-63bb00d1046b)
+
 
 Then the trigger arrow: 
 
-![entityChatResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityChatResponse.png)
+![entityChatResponse](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/3c1522db-61c8-41dc-becb-11f7da87b4c1)
 
 And this is the conversation with the bot: 
 
