@@ -98,15 +98,15 @@ It is also possible to use recognized entity values to trigger specific Chat Res
 Here a quick example: 
 First we have our NLU model: 
 
-![numberEntity](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/numberEntity.png)
+![numberEntity](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/numberEntity.png)
 
 Then the trigger arrow: 
 
-![entityChatResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityChatResponse.png)
+![entityChatResponse](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityChatResponse.png)
 
 And this is the conversation with the bot: 
 
-![entityChatResponseExample](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/READMEImages/entityChatResponseExample.png)
+![entityChatResponseExample](https://github.com/rwth-acis/Social-Bot-Framework/blob/master/assets/wiki-images/entityChatResponseExample.png)
 
 ### File Messages
 
