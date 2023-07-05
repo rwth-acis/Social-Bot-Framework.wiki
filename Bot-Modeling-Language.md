@@ -207,7 +207,11 @@ Currently supported types of message components in Slack:
 - action radio buttons
 - divider
 
-
+### Using forms or path variables to make a function call
+It is also possible to call functions that consume forms. 
+To access these functions, one only needs to set the Action Parameter Type to "form". 
+This will let our bots know that the function they are about to call consumes form data. 
+Similarly, setting the Action Parameter Type to "path" lets our bots know to replace the corresponding path variable by the defined value.  
 ### Sending Files to a Service
 
 When modeling the conversation between bot and user, there is also the possibility to let the bot expect files from a user. To be precise, a user could trigger a service by sending a file, which would get forwarded to the service for further processing. Let us take our communication state from before and presume that the Bot Action Element is a service that expects a file:
