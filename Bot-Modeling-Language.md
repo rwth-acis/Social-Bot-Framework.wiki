@@ -28,7 +28,7 @@ First, to be able to deploy the bot (on a running instance of the [SBFManager](h
 The Bot element will only need a name, with which the las2peer network will identify the created bot.
 When creating a Chatbot, some additional elements are needed. These will be the NLU Knowledge element and the Messenger element. The Bot element will use the "has" relation connecting both of these elements.
 
-![ChatbotBasicConfiguration](assets/ChatbotBasicConfiguration.png)
+![ChatbotBasicConfiguration](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/3e9905ef-c428-4120-b80c-46139eac299f)
 
 The NLU Knowledge element represents the bot's used NLU Model(language model), thus the bot's vocabulary. As attributes, the NLU Knowledge element will need an arbitrary name, the address of the Rasa server hosting the NLU Model, and an ID to differentiate between multiple NLU Models, as a bot can possess multiple NLU Models. The Messenger element will represent the used communication platform, for which the platforms Slack and Rocket.Chat are currently available. After setting a platform as an attribute, an additional authentication token will be needed which should be provided by the platforms themselves.
 
