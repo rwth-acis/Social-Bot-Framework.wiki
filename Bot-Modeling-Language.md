@@ -166,6 +166,27 @@ The `text` attribute represents the service's response to the user.
 
 The `closeContext` attribute is a boolean value that informs the Social Bot Manager if the communication state is to be maintained or stopped. (Note that, if no closeContext attribute is found, the communication state will automatically be stopped.)
 
+Note that it is possible to answer with other attributes, these will get stored in the social-bot-manager and can be used later on in messages or as action parameters for service calls (The same goes for recognized entities).
+Let's imagine our bot made a service call and responded with the following json object:  
+
+```json
+{
+    "text": "You just passed the test!",
+    "closeContext": "true",
+    "grade": "1.0"
+}
+```
+One can now either use "grade" in a bot answer or as a parameter for a service call. 
+
+![image](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/25c40a30-61ae-4b5d-9bfa-4d74164beb59)
+
+![image](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/76155f9c-e486-4f68-aee4-d5591e340706)
+
+There also exists pre-defined variables that can always be replaced in messages and action parameters: 
+* email
+* channel
+* intent
+
 The service can also respond to the request with a json file containing the following data:
 
 ```json
@@ -185,6 +206,7 @@ Currently supported types of message components in Slack:
 - action buttons
 - action radio buttons
 - divider
+
 
 ### Sending Files to a Service
 
