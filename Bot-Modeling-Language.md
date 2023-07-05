@@ -54,8 +54,6 @@ An additional option is to define multiple messages in the Incoming Message elem
 
 ![MultipleMessageModelling](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/ebaab7e4-6efd-4cc5-ac21-48911146f537)
 
-Adding an Incoming Message with the Intent attribute set to "default" would lead to the bot giving out a default answer if it does not understand a message (i.e. having low confidence when extracting the Intent).
-
 ### Default Bot Message
 Adding an Incoming Message with the Intent attribute set to "default" would lead to the bot giving out a default answer if it does not understand a message (i.e. having low confidence when extracting the Intent) and stop the current conversation path.
 
@@ -69,7 +67,7 @@ Adding an Incoming Message with the Intent attribute set to "exit" would lead to
 
 ### Modelling Chatbot-User Interaction: Creating a Conversation Path
 
-After a first chat interaction with the bot, there also is the possibility to create a conversation path, which will make the bot wait for specific Intents and trigger Chat Responses that could be triggered in this conversation path and not from the initial state of the conversation. To create a conversation path, the "leadsTo" relation can be used between Incoming Message elements, where the "label" attribute of the "leadsTo" relation must contain the follow-up Intent.
+After a first chat interaction with the bot, there also is the possibility to create a conversation path, which will make the bot wait for specific Intents and trigger Responses that could be triggered in this conversation path and not from the initial state of the conversation. To create a conversation path, the "leadsTo" relation can be used between Incoming Message elements, where the "label" attribute of the "leadsTo" relation must contain the follow-up Intent.
 
 ![communicationstate](assets/leadsToModelling.png)
 
