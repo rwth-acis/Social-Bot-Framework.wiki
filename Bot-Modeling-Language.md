@@ -69,6 +69,8 @@ Adding an Incoming Message with the Intent attribute set to "exit" would lead to
 
 After a first chat interaction with the bot, there also is the possibility to create a conversation path, which will make the bot wait for specific Intents and trigger Responses that could be triggered in this conversation path and not from the initial state of the conversation. To create a conversation path, the "leadsTo" relation can be used between Incoming Message elements, where the "label" attribute of the "leadsTo" relation must contain the follow-up Intent.
 
+![image](https://github.com/rwth-acis/Social-Bot-Framework/assets/50965489/4a5c07ef-6a85-4a18-a48a-193ed70b53a2)
+
 ![communicationstate](assets/leadsToModelling.png)
 
 The Intent attribute of the follow-up Incoming Message elements can remain empty as the leadsTo relation will take care of forwarding the state. For these messages to be reachable from the initial state, the Messenger will again need to connect to these elements using the "generates" relation and the elements will also need to have the Intent attribute set. Once there is no follow-up message the conversation path will be quit and the conversation will go back to the initial state. If no fitting Intent is recognized, the bot will simply send the default message. If one of the leadsTo relations is empty, this path will be taken if no fitting Intent was found while in a conversation.
