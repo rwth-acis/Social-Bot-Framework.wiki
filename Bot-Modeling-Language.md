@@ -144,7 +144,7 @@ Apart from the defined action parameters, the JSON body contained in the request
     "msg": "Message the bot received from the user",
     "botId": "AgentId of Bot",
     "botName":"Name of Bot",
-    "messenger": "Name of Messenger"m
+    "messenger": "Name of Messenger",
     "channel": "Channel Id of bot and user conversation",
     "intent":"Recognized Intent",
     "entities":"List of recongized entities",
